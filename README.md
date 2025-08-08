@@ -8,7 +8,7 @@
 A fun experimental project designed to explore patterns in lottery numbers. Python bot scrapes winning combinations from 2009 to present, analyzes the most common number in each position, and generates a “likely” set of numbers based on historical trends.
 
 🛠 Features
-<br/>
+<br/><br/>
 📊 Data Analysis – Identifies the most frequent numbers in each draw position.
 
 🌐 Web Scraping – Collects real lottery results from 2009 onward.
@@ -16,5 +16,5 @@ A fun experimental project designed to explore patterns in lottery numbers. Pyth
 🔮 Number Prediction – Generates a suggested set of numbers based on past trends.
 
 💡 Purpose
-<br/>
+<br/><br/>
 This project was built as a hands-on way to learn and experiment with web scraping, and data analysis. While it’s not a crystal ball for winning the lottery, it’s a great tool for exploring patterns in historical data.
